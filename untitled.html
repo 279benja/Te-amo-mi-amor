@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Para ** 💖</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #ffe6ec;
+            font-family: Arial, sans-serif;
+        }
+
+        .envelope {
+            width: 260px;
+            height: 180px;
+            background: #c1121f;
+            position: relative;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            border-radius: 6px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .3);
+        }
+
+        .envelope::before {
+            content: "";
+            position: absolute;
+            top: -90px;
+            left: 0;
+            width: 0;
+            height: 0;
+            border-left: 130px solid transparent;
+            border-right: 130px solid transparent;
+            border-bottom: 90px solid #e63946;
+        }
+
+        #photo {
+            display: none;
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .3);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="envelope">Te Amo Mi Princesa, Mi Anea 💕</div>
+    <p><img id="photo" src="imagen.jpg" alt="Nuestro amor"></p>
+    <script>
+        function openLove() {
+          document.querySelector('.envelope').style.display = 'none';
+          document.getElementById('photo').style.display = 'block';
+        }
+    </script>
+
+<div style="color: red">Prueba de Word a HTML - por favor <a href="https://wordtohtml.net/site/payment">Go PRO</a> para obtener el HTML completo.</div>
+</body>
+
+</html>
